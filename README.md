@@ -8,8 +8,6 @@ PP8 · PP12 · PP14 비공식 한국어 패치 배포소
 | 파워프로군 포켓 12 | [PP12 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP12-v1.0.0) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP12%5D%20) |
 | 파워프로군 포켓 14 | [PP14 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP14-v1.0.0) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP14%5D%20) |
 
-목록이 비어 있으면 아직 이곳에 게시된 버전이 없습니다.
-
 ## 패치 적용
 
 1. 세이브 파일을 백업하고, 해당 작품의 릴리스에서 지원하는 원본 버전을 확인하세요.
