@@ -9,7 +9,7 @@ PP8 · PP11 · PP12 · PP14 비공식 한국어 패치 배포소
 | 파워프로군 포켓 12 | [PP12 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP12-v1.0.5) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP12%5D%20) |
 | 파워프로군 포켓 14 | [PP14 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP14-v1.1) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP14%5D%20) |
 
-> **PP14 v1.1에서 Android용 melonDS 호환성을 개선했습니다.** 여전히 화면이 멈추면 melonDS 설정에서 **JIT를 끄고** 앱을 완전히 종료한 뒤 타이틀부터 다시 시작하세요.
+
 
 ## 패치 적용
 
