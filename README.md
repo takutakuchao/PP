@@ -1,9 +1,10 @@
 # 파워프로군 포켓 한글패치
 
-PP8 · PP11 · PP12 · PP14 비공식 한국어 패치 배포소
+PP7 · PP8 · PP11 · PP12 · PP14 비공식 한국어 패치 배포소
 
 | 작품 | 패치 및 변경 내역 | 문의 |
 | --- | --- | --- |
+| 파워프로군 포켓 7 | [PP7 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP7-v1.0.0) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP7%5D%20) |
 | 파워프로군 포켓 8 | [PP8 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP8-v1.0.0) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP8%5D%20) |
 | 파워프로군 포켓 11 | [PP11 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP11-v1.0.2) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP11%5D%20) |
 | 파워프로군 포켓 12 | [PP12 릴리스](https://github.com/takutakuchao/PP/releases/tag/PP12-v1.0.5) | [오류 제보](https://github.com/takutakuchao/PP/issues/new?title=%5BPP12%5D%20) |
